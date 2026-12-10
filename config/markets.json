@@ -9,7 +9,7 @@
  */
 {
   "markets": {
-    "ireland-🏆": {
+    "gb": {
       "parent": "@default"
     }
   }
