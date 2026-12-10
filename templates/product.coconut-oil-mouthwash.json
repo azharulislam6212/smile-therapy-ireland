@@ -1,0 +1,378 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "loox-rating": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-rating/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "contentSize": 16,
+            "pattern": "",
+            "hideText": false,
+            "alignment": "",
+            "layout": "",
+            "textColor": "",
+            "starColor": "",
+            "showAllReviews": false,
+            "looxOpenFloatingWidget": false,
+            "emptyRatingWidget": false
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "custom_tags_jafdNV": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88_c6624697-955a-4a96-8672-919f60ef2599.png",
+            "first_tag": "OUR BIGGEST SALE YET | FREE IRELAND DELIVERY | NO MINIMUM SPEND",
+            "second_tag": ""
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "a9b4a6b1-0510-4a35-9585-e3c2b9c417d2": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "reviews_to_display": "",
+            "default_tab": "automatic",
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "loox-rating",
+        "rating",
+        "price",
+        "custom_tags_jafdNV",
+        "caption",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "a9b4a6b1-0510-4a35-9585-e3c2b9c417d2"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_YrqdQH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TjQeQx": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"I GOT TIRED OF SUPERMARKET MOUTHWASHES & FOUND THIS - AN ABSOLOUTE GEM, REALLY EFFECTIVE & WITHOUT CHEMICALS! - WORTH EVERY PENNY\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text_WBhpR7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Jermine. S</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TjQeQx",
+        "text_WBhpR7"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Benefits & Features",
+            "icon": "check_mark",
+            "row_content": "<p>✔️ Brightens your smile naturally without harsh chemicals<br/>✔️ Freshens breath by helping neutralise odour-causing buildup<br/>✔️ Helps refresh the mouth and lift impurities as part of your daily routine<br/>✔️ Helps reduce visible buildup on teeth for a cleaner feel<br/>✔️ Gentle on teeth and gums — safe for daily use without damaging enamel<br/>✔️ Convenient sachets make oil pulling easy and portable<br/>✔️ Crafted with the finest grade coconut oil for effective daily care<br/>✔️ Rich in antioxidants, supporting your natural oral care routine<br/>✔️ Soothes the mouth and supports a clean, fresh feel<br/>✔️ Enhances your oral care routine, turning it into a refreshing ritual</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "List of ingredients",
+            "icon": "leaf",
+            "row_content": "<ul><li>Finest Grade Coconut Oil</li><li>Peppermint Oil</li></ul><p><strong>100%  Natural</strong></p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How to use?",
+            "icon": "question_mark",
+            "row_content": "<p>1. Rip the sachet and pour the contents into your mouth</p><p>2. Swish the oil around your mouth<br/><em>(Recommended to keep in your mouth for 5-8 minutes)</em></p><p>3. Spit & Rinse</p><p><strong>Recommended to use daily!</strong></p>",
+            "page": ""
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Whats in the box?",
+            "icon": "box",
+            "row_content": "<p><strong>Each order of Coconut Oil Pulling Mouthwash of 16 Sachets. </strong></p><p>16x individually packed strips for individual uses</p><p>1x Manual</p>",
+            "page": ""
+          }
+        },
+        "dc156c5a-46c9-43e5-acbd-475340353fc0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Warnings & Cautions",
+            "icon": "lightning_bolt",
+            "row_content": "<p>Keep out of reach of children.</p><p>Do not swallow the oil; spit it out after use.</p><p>Consult a dentist if you have dental issues.</p><p>Store in a cool, dry place and seal tightly.</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "The science behind Coconut Oil Pulling:",
+            "icon": "eye",
+            "row_content": "<p>Coconut oil pulling has been used for generations as a natural addition to oral care routines. Our single-serve sachets are packed with high-quality coconut oil, naturally rich in lauric acid—a fatty acid widely recognised for its cleansing properties.<br/><br/>This daily swishing ritual helps remove debris and impurities from the mouth, leaving your breath feeling fresh and your mouth revitalised. With its smooth consistency and light coconut taste, it’s a simple yet powerful way to elevate your self-care routine.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_34fnPk": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "Can Coconut Oil Pulling be used on composite bonding, veneers or fillings?",
+            "icon": "question_mark",
+            "row_content": "<p>Yes, coconut oil pulling is safe for composite bonding, veneers, and fillings. Its antibacterial properties help maintain oral hygiene without damaging dental work. The gentle, non-abrasive nature of coconut oil preserves the integrity of cosmetic materials.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "collapsible-row-1",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "2eef6090-250f-48ad-a4ec-4aacca83c975",
+        "dc156c5a-46c9-43e5-acbd-475340353fc0",
+        "collapsible-row-0",
+        "collapsible_row_34fnPk"
+      ],
+      "settings": {
+        "caption": "COCONUT OIL PULLING MOUTHWASH",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 32
+      }
+    },
+    "16631668754f796b02": {
+      "type": "index-custom-section-bars",
+      "blocks": {
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "Free Ireland Delivery",
+            "sub-title": ""
+          }
+        },
+        "af983e68-10ac-4309-949d-5ca21cea51e7": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "526109f0-884e-4674-800b-e3b3f978d9a5": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan<br> Certified",
+            "sub-title": ""
+          }
+        },
+        "9518564d-3948-4496-b9b7-11e23a5ef137": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "30 Day Money Back  Guarantee",
+            "sub-title": ""
+          }
+        },
+        "fd363c03-b8d7-47ef-9260-25049ad70c98": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "500,000 + Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70",
+        "af983e68-10ac-4309-949d-5ca21cea51e7",
+        "526109f0-884e-4674-800b-e3b3f978d9a5",
+        "9518564d-3948-4496-b9b7-11e23a5ef137",
+        "fd363c03-b8d7-47ef-9260-25049ad70c98"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_3.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"EASY TO USE, AFFORDABLE AND DOES EXACTLY WHAT IT SAYS. GREAT PRODUCT AND SERVICE, THANKS SMILE THERAPY &lt;3\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Mikaila. S</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-1",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 16
+      }
+    },
+    "166469373771a677b6": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_hdKVzG": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_hdKVzG"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "loox-product-reviews-app-section": {
+      "type": "apps",
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_YrqdQH",
+    "collapsible-content",
+    "16631668754f796b02",
+    "product-recommendations",
+    "rich-text-0",
+    "166469373771a677b6",
+    "loox-product-reviews-app-section"
+  ]
+}

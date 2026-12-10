@@ -1,0 +1,368 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "custom_tags_9aPR9U": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88.png",
+            "first_tag": "OUR BIGGEST SALE YET | FREE IRELAND  DELIVERY",
+            "second_tag": ""
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "loox-rating": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-rating/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "contentSize": 16,
+            "pattern": "",
+            "hideText": false,
+            "alignment": "",
+            "layout": "",
+            "textColor": "",
+            "starColor": "",
+            "showAllReviews": false,
+            "looxOpenFloatingWidget": false,
+            "emptyRatingWidget": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "a9b4a6b1-0510-4a35-9585-e3c2b9c417d2": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "reviews_to_display": "",
+            "default_tab": "automatic",
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "custom_tags_9aPR9U",
+        "caption",
+        "rating",
+        "description",
+        "loox-rating",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "a9b4a6b1-0510-4a35-9585-e3c2b9c417d2"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_YrqdQH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TjQeQx": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"BEST TOOTHPASTE EVER! MY TEETH FEEL AMAZING ALL DAY, AND I WAKE UP TO FRESH BREATH AND A CLEAN MOUTH, IT'S CRAZY GOOD\" </p>",
+            "heading_size": "h2"
+          }
+        },
+        "text_WBhpR7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Sara. T</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TjQeQx",
+        "text_WBhpR7"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Benefits & Features",
+            "icon": "lightning_bolt",
+            "row_content": "<p>✔ Wake up with fresher breath and cleaner-feeling teeth<br/>✔ Day formula gently cleans, brightens, and helps lift stains<br/>✔ Night formula supports enamel care and comforts the mouth<br/>✔ Helps reduce surface stains from coffee, wine & smoking<br/>✔ Round-the-clock freshness and care for a brighter-looking smile<br/>✔ Helps reduce buildup and supports daily oral hygiene<br/>✔ Supports enamel maintenance while you sleep<br/>✔ Gentle on sensitive teeth<br/>✔ A great upgrade to your daily toothpaste<br/>✔ Carefully crafted ingredients</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What makes our toothpaste different?",
+            "icon": "question_mark",
+            "row_content": "<p>During the day, your teeth are constantly exposed to food, drinks, and acids, which can lead to stains and buildup. Our day formula uses advanced care to help address these challenges, keeping your teeth looking bright, feeling clean, and well-cared for. At night, as you rest and breathe, your mouth dries out, making your teeth more prone to dryness and surface buildup. That’s where the science of our night formula steps in—comforting the mouth, supporting enamel care, and delivering targeted freshness while you sleep. Each formula is carefully developed to give your smile what it needs, when it needs it.</p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "box",
+            "row_content": "<p>Each order of Day & Night Toothpaste consists of:</p><ul><li>1x Day Toothpaste</li><li>1x Night Toothpaste</li><li>1x Premium Box Packaging</li></ul>",
+            "page": ""
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "List of ingredients",
+            "icon": "leaf",
+            "row_content": "<p><strong>Day Toothpaste:<br/></strong>Sorbitol, Water, Hydrated Silica, Glycerin (Vegetable), Sodium Lauroyl Sarcosinate, Cellulose Gum, Calcium Carbonate, Sodium Benzoate, Potassium Phosphate, Disodium Phosphate, Menthol, Polysorbate 20, Sodium Fluoride, Stevia Leaf Extract, Peppermint Oil, Flavour, Magnesium Carbonate Hydroxide, and Carrageenan (Natural), <br/><br/><strong>Night Toothpaste</strong><br/>Sorbitol, Water, Hydrated Silica, Glycerin (Vegetable), Sodium Lauroyl Sarcosinate, Cellulose Gum, Calcium Carbonate, Aloe Barbadensis Leaf Juice (Aloe Vera), Sodium Benzoate, Menthol, Polysorbate 20, Sodium Fluoride, Stevia Leaf Extract, Peppermint Oil, Flavour, Menthol, Charcoal Powder, Bentonite Clay, and Magnesium Carbonate Hydroxide</p>",
+            "page": ""
+          }
+        },
+        "dc156c5a-46c9-43e5-acbd-475340353fc0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cautions",
+            "icon": "lightning_bolt",
+            "row_content": "<p>1. Avoid Ingestion: Though safe, avoid swallowing the toothpaste. Rinse thoroughly after brushing.</p><p>2. Quantity: Use only a pea-sized amount for optimal cleaning. Too much can lead to excess foaming and waste.</p><p>3. Storage: Keep the toothpaste in a cool, dry place with the cap tightly sealed to prevent drying or contamination.</p><p>4. Children: This product is intended for ages 16+. Keep out of reach of children.</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "Can the Day & Night Toothpaste be used on composite bonding, veneers or fillings?",
+            "icon": "question_mark",
+            "row_content": "<p>Yes, the Day & Night Toothpaste is safe to use on composite bonding, veneers, and fillings. Its gentle yet effective formula is designed to clean and protect your teeth without damaging or scratching dental work. It helps maintain the health and appearance of your smile while providing complete care for natural and treated teeth. For any specific concerns, it’s always best to consult with your dentist.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "collapsible-row-1",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "2eef6090-250f-48ad-a4ec-4aacca83c975",
+        "dc156c5a-46c9-43e5-acbd-475340353fc0",
+        "collapsible-row-0"
+      ],
+      "settings": {
+        "caption": "Day & Night Toothpaste",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 32
+      }
+    },
+    "16631668754f796b02": {
+      "type": "index-custom-section-bars",
+      "blocks": {
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "Free Ireland Delivery",
+            "sub-title": ""
+          }
+        },
+        "af983e68-10ac-4309-949d-5ca21cea51e7": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "526109f0-884e-4674-800b-e3b3f978d9a5": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan<br> Certified",
+            "sub-title": ""
+          }
+        },
+        "9518564d-3948-4496-b9b7-11e23a5ef137": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "30 Day Money Back  Guarantee",
+            "sub-title": ""
+          }
+        },
+        "fd363c03-b8d7-47ef-9260-25049ad70c98": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "500,000 + Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70",
+        "af983e68-10ac-4309-949d-5ca21cea51e7",
+        "526109f0-884e-4674-800b-e3b3f978d9a5",
+        "9518564d-3948-4496-b9b7-11e23a5ef137",
+        "fd363c03-b8d7-47ef-9260-25049ad70c98"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_3.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"EASY TO USE, AFFORDABLE AND DOES EXACTLY WHAT IT SAYS. GREAT PRODUCT AND SERVICE, THANKS SMILE THERAPY &lt;3\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Mikaila. S</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-1",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 16
+      }
+    },
+    "166469373771a677b6": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_hdKVzG": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_hdKVzG"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "loox-product-reviews-app-section": {
+      "type": "apps",
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_YrqdQH",
+    "collapsible-content",
+    "16631668754f796b02",
+    "product-recommendations",
+    "rich-text-0",
+    "166469373771a677b6",
+    "loox-product-reviews-app-section"
+  ]
+}

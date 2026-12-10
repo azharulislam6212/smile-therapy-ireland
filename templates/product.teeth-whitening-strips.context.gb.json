@@ -1,0 +1,28 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.teeth-whitening-strips.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "0aa65f75-5b0a-4bed-8504-73c5104500b1": {
+          "disabled": false,
+          "settings": {
+            "first_tag": "SPECIAL DEAL: BUY 2 FOR £29.99! USE CODE: \"STRIPS2OFFER\""
+          }
+        }
+      }
+    }
+  }
+}

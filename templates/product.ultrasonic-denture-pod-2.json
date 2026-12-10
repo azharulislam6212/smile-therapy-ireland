@@ -1,0 +1,414 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_D88CHx": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "loox-rating": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-rating/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "contentSize": 16,
+            "pattern": "",
+            "hideText": false,
+            "alignment": "",
+            "layout": "",
+            "textColor": "",
+            "starColor": "",
+            "showAllReviews": false,
+            "looxOpenFloatingWidget": false,
+            "emptyRatingWidget": false
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "custom_tags_m4yAMn": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88_6b66167e-6a6e-40c8-a6c1-961155586638.png",
+            "first_tag": "OUR BIGGEST SALE YET | FREE IRELAND DELIVERY | NO MINIMUM SPEND",
+            "second_tag": ""
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "a9b4a6b1-0510-4a35-9585-e3c2b9c417d2": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "reviews_to_display": "",
+            "default_tab": "automatic",
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_D88CHx",
+        "rating",
+        "loox-rating",
+        "price",
+        "custom_tags_m4yAMn",
+        "caption",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "a9b4a6b1-0510-4a35-9585-e3c2b9c417d2"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_YrqdQH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TjQeQx": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"THIS IS BY FAR THE BEST RETAINER CLEANER I'VE EVER HAD, I LITERALLY SEE A SPOTLESS CLEAN EVERY SINGLE TIME!\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text_WBhpR7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Maria. L</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TjQeQx",
+        "text_WBhpR7"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Features:",
+            "icon": "lightning_bolt",
+            "row_content": "<p>✔ 45,000Hz ultrasonic cleaning gently lifts surface buildup<br/>✔ Built-in safety sensor switches off after 20 min continuous use, cools for 20 min before reuse<br/>✔ Built-in overheat sensor shuts off the device automatically at 50°C.<br/>✔ Fast automatic cleaning cycle for daily use<br/>✔ Two cleaning modes for delicate and durable items<br/>✔ Non-abrasive cleaning with no brushing required<br/>✔ Quiet operation for comfortable everyday use<br/>✔ Stainless steel inner tank for durability<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Benefits",
+            "icon": "heart",
+            "row_content": "<p>✔ Keeps dental appliances looking fresh and clean<br/>✔ Helps reduce surface stains and unwanted odours<br/>✔ Saves time with quick, automated cleaning<br/>✔ Gentle enough for regular use when used correctly<br/>✔ Easy to use at home or while travelling<br/>✔ Reduces the need for manual scrubbing</p>",
+            "page": ""
+          }
+        },
+        "dc156c5a-46c9-43e5-acbd-475340353fc0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cleaning Modes",
+            "icon": "question_mark",
+            "row_content": "<p><strong>Short Clean Cycle (5 minutes)<br/></strong>For retainers, aligners, mouth guards, and other delicate items.</p><p><strong>Long Clean Cycle (10 minutes)<br/></strong>For durable items such as metal jewellery or keys. Not suitable for plastics or heat-sensitive items.</p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "box",
+            "row_content": "<ul><li>1x Ultrasonic Cleaning Pod<br/></li><li>1x Cleaning Basket<br/></li><li>6x Cleaning Tablets<br/></li><li>1X 24W Power Adapter with Pin charger<br/></li><li>1x User Manual</li></ul>",
+            "page": ""
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How to Use?",
+            "icon": "chat_bubble",
+            "row_content": "<ol><li>Fill the tank with clean, room-temperature water and add a cleaning tablet</li><li>Place the item in the basket and close the lid</li><li>Press the power button once for the 5-minute cycle, or press and hold for the 10-minute cycle</li><li>When the cycle ends, remove the item, rinse with water, and dry the tank</li></ol>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Specification",
+            "icon": "clipboard",
+            "row_content": "<p><strong>Ultrasonic Frequency:</strong> 45,000Hz</p><p><strong>Power:</strong> 24W</p><p><strong>Capacity: </strong>200mL</p><p><strong>Cleaning Time:</strong> 5 to 10 minutes depending upon your appliance</p><p><strong>Tank Size: </strong>78 × 78 × 40 mm</p><p><strong>Product Size:</strong> 107 × 107 × 94.5 mm</p><p><strong>Rated Voltage:</strong> 12V / 2A</p><p><strong>Charging / Power Input:</strong> DC Power Adapter with Pin charger</p><p><strong>Materials:</strong> Stainless steel tank with ABS outer body</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_34fnPk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Care Instructions",
+            "icon": "question_mark",
+            "row_content": "<p>✓ Use room temperature water only<br/>✓ Check the user manual to select the appropriate cleaning time for your item.<br/>✓ If the device overheats, it will automatically shut off and remain inactive for approximately 30 minutes before it can be used again<br/>✓ Do not use hot or corrosive liquids<br/>✓ Avoid using on heat-sensitive or glued items<br/>✓ Avoid water near the charging socket<br/>✓ Empty and dry the tank after each use<br/>✓ Store in a cool, dry place<br/>✓ Keep out of reach of children and pets\\<br/>✓ Do not open or modify the device<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_DV3bUA": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Suitable For",
+            "icon": "return",
+            "row_content": "<ul><li>Retainers</li><li>Dentures</li><li>Aligners</li><li>Rings</li><li>Toothbrush Heads</li><li>Dental trays</li><li>Night/Mouth Guards</li><li>Coins</li><li>Small Jewellery</li></ul>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "collapsible-row-1",
+        "dc156c5a-46c9-43e5-acbd-475340353fc0",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "2eef6090-250f-48ad-a4ec-4aacca83c975",
+        "collapsible-row-0",
+        "collapsible_row_34fnPk",
+        "collapsible_row_DV3bUA"
+      ],
+      "settings": {
+        "caption": "Ultrasonic Denture Cleaning Pod Pro",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 32
+      }
+    },
+    "16631668754f796b02": {
+      "type": "index-custom-section-bars",
+      "blocks": {
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "Free Ireland Delivery",
+            "sub-title": ""
+          }
+        },
+        "af983e68-10ac-4309-949d-5ca21cea51e7": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "526109f0-884e-4674-800b-e3b3f978d9a5": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan<br> Certified",
+            "sub-title": ""
+          }
+        },
+        "9518564d-3948-4496-b9b7-11e23a5ef137": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "30 Day Money Back  Guarantee",
+            "sub-title": ""
+          }
+        },
+        "fd363c03-b8d7-47ef-9260-25049ad70c98": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "500,000 + Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70",
+        "af983e68-10ac-4309-949d-5ca21cea51e7",
+        "526109f0-884e-4674-800b-e3b3f978d9a5",
+        "9518564d-3948-4496-b9b7-11e23a5ef137",
+        "fd363c03-b8d7-47ef-9260-25049ad70c98"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_3.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"EASY TO USE, AFFORDABLE AND DOES EXACTLY WHAT IT SAYS. GREAT PRODUCT AND SERVICE, THANKS SMILE THERAPY &lt;3\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Mikaila. S</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-1",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 16
+      }
+    },
+    "166469373771a677b6": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_hdKVzG": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_hdKVzG"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "17496560180b1e335e": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_AnTUaM": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_AnTUaM"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "loox-product-reviews-app-section": {
+      "type": "apps",
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_YrqdQH",
+    "collapsible-content",
+    "16631668754f796b02",
+    "product-recommendations",
+    "rich-text-0",
+    "166469373771a677b6",
+    "17496560180b1e335e",
+    "loox-product-reviews-app-section"
+  ]
+}

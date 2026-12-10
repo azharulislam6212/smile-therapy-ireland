@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.teeth-whitening-kit.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "main": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "2d2d503e-227c-4d86-9b1c-b8bdcbf2a139": {
+          "settings": {
+            "first_tag": "GIFT A LOVED ONE! BUY 2 FOR £29.99!  JUST ADD 2 TO CART!"
+          }
+        }
+      }
+    },
+    "collapsible-content": {
+      "settings": {},
+      "blocks": {
+        "collapsible-row-3": {
+          "settings": {
+            "row_content": "<p>Glycerin, Aqua/ Water,PVP, Ethylcellulose, Alcohol, Sodium<br/>Polyacrylate, Phthalimidoperoxycaproic Acid (PAP)，Xylitol.<br/>Potassium Citrate, Hydroxyapatite, Rebaudioside A, Menthol,<br/>Sodium Citrate,Xanthan Gum, PVM/ MA Copolymer,<br/>C12-15 Pareth-3.</p>"
+          }
+        }
+      }
+    }
+  }
+}

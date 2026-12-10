@@ -1,0 +1,33 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.water-flosser.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "main": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "4b5187ef-6563-4eaf-8d8d-6415e52c432d": {
+          "settings": {
+            "first_tag": "SPECIAL OFFER: BUY 2 FOR £50! | BUY 3 FOR £65! BUY 4 FOR £75! - JUST ADD TO CART"
+          }
+        },
+        "629dcd9c-001d-4602-bdc4-ee2fca07367a": {
+          "settings": {
+            "clearpay_text": "or 4 interest-free payments of £7.50 with"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,665 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1662408039b6d761a1": {
+      "type": "index-custom-section-banner",
+      "settings": {
+        "background-d": "shopify://shop_images/banner-bg_1_1.png",
+        "background-m": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_1.png",
+        "color1": "#179ccd",
+        "badge": "BEST SELLER",
+        "subtitle": "",
+        "title": "Ultrasonic Tooth Cleaner",
+        "description": "<p>Uses advanced vibration technology to help remove plaque, stains, and tartar from your teeth, leaving them cleaner and fresher in minutes.</p>",
+        "btn-color1": "",
+        "btn_text_1": "ORDER NOW",
+        "btn_link_1": "shopify://products/ultrasonic-tooth-cleaner-hp1",
+        "btn-color2": "",
+        "btn_text_2": "vIEW ALL PRODUCTS",
+        "btn_link_2": "shopify://collections/shop-all",
+        "image": "shopify://shop_images/Untitled_design_-_2023-10-29T162358.408.png"
+      }
+    },
+    "16624171275daadf66": {
+      "type": "index-custom-section-features-on",
+      "blocks": {
+        "bc2435c2-9e4c-4d3c-8536-fa0923d802d0": {
+          "type": "icons",
+          "settings": {
+            "img-icon": "shopify://shop_images/partner-icon-3.png"
+          }
+        },
+        "7ce7a12e-f782-4872-95fe-ad0870fcc804": {
+          "type": "icons",
+          "settings": {
+            "img-icon": "shopify://shop_images/partner-icon-5_1.png"
+          }
+        },
+        "1d7cf1eb-9446-4500-b3ee-9d03aa67f344": {
+          "type": "icons",
+          "settings": {
+            "img-icon": "shopify://shop_images/partner-icon-1.png"
+          }
+        },
+        "770ac465-d8a6-4497-8f01-243289a60b21": {
+          "type": "icons",
+          "settings": {
+            "img-icon": "shopify://shop_images/partner-icon-2.png"
+          }
+        },
+        "7adcb99c-a4f7-4978-84f9-21abc52a2398": {
+          "type": "icons",
+          "settings": {
+            "img-icon": "shopify://shop_images/partner-icon-6.png"
+          }
+        },
+        "1aee37c5-48d2-403a-996d-90c48c875045": {
+          "type": "icons",
+          "settings": {
+            "img-icon": "shopify://shop_images/partner-icon-4.png"
+          }
+        },
+        "113cb8b3-16a8-450d-93f6-5c04ff7d1b58": {
+          "type": "icons",
+          "settings": {
+            "img-icon": "shopify://shop_images/partner-icon-1_1.png"
+          }
+        }
+      },
+      "block_order": [
+        "bc2435c2-9e4c-4d3c-8536-fa0923d802d0",
+        "7ce7a12e-f782-4872-95fe-ad0870fcc804",
+        "1d7cf1eb-9446-4500-b3ee-9d03aa67f344",
+        "770ac465-d8a6-4497-8f01-243289a60b21",
+        "7adcb99c-a4f7-4978-84f9-21abc52a2398",
+        "1aee37c5-48d2-403a-996d-90c48c875045",
+        "113cb8b3-16a8-450d-93f6-5c04ff7d1b58"
+      ],
+      "settings": {}
+    },
+    "16624209762ef63d20": {
+      "type": "index-custom-section-browse-more-product",
+      "blocks": {
+        "b69584ff-d295-47b6-90e3-f3c38609163d": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/2_d032ae5b-0fc8-4da5-9bbc-83d7d496f23a.png",
+            "heading": "Ultrasonic Tooth Cleaner",
+            "description": "Advanced vibration technology to remove any plaque, stains, or tartar!",
+            "btn_txt": "Add to cart -",
+            "product": "ultrasonic-tooth-cleaner-tt1"
+          }
+        },
+        "88dd904d-9df1-40db-8a34-24ce35a6c814": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/Teeth_Whitening_kit_mockup_without_BG.png",
+            "heading": "Advanced Teeth Whitening Kit",
+            "description": "Professional level teeth whitening,\nfrom the comfort of your home.",
+            "btn_txt": "Add to cart -",
+            "product": "advanced-teeth-whitening-kit-tt1"
+          }
+        },
+        "40c851f8-4aeb-444c-a03b-bbfdddb6a35f": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/product-1.png",
+            "heading": "V34 Colour Corrector",
+            "description": "A new way to brighten your smile, using colour correcting technology.",
+            "btn_txt": "Add to cart",
+            "product": "v34-colour-corrector-cp1"
+          }
+        },
+        "product_RQbaCM": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/Water_Flosser_Pro_Without_BG.png",
+            "heading": "5-In-1 Water Flosser Pro",
+            "description": "Remove bacteria deep between teeth and below gum-line where traditional flossing cant reach.",
+            "btn_txt": "ADD TO CART",
+            "product": "water-flosser-pro"
+          }
+        },
+        "3f8496c9-a6e2-476d-9f46-d898314e2f59": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/Teeth_Whitening_Stip_mockup.png",
+            "heading": "PAP+ Teeth Whitening Strips",
+            "description": "Whiten anywhere on-the-go with our PAP+ Strips.",
+            "btn_txt": "Add to cart -",
+            "product": "teeth-whitening-strips-14-patches-tt1"
+          }
+        },
+        "49910852-279d-4960-a544-24b3ea853b3c": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/Teeth_Whitening_Pen_Without_Bg.png",
+            "heading": "Teeth Whitening Pen",
+            "description": "Whiten your teeth on the go with instant results in less than a minute!",
+            "btn_txt": "Add to cart -",
+            "product": "teeth-whitening-pen-cp1"
+          }
+        },
+        "cfcd69f2-2321-4898-8b0e-7815dfa04f28": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/product-4.png",
+            "heading": "Bamboo Toothbrush",
+            "description": "The perfect eco-friendly replacement to your plastic throw-away's!",
+            "btn_txt": "ADD TO CART",
+            "product": "bamboo-toothbrush-cp1"
+          }
+        },
+        "c3e46717-ebd5-4d74-a39a-c54c483caeca": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/Dental_Floss_without_bg.png",
+            "heading": "Mint Dental Floss (100)",
+            "description": "Essential fresh mint dental floss can do what brushing misses leaving a minty breath after each use!",
+            "btn_txt": "ADD TO CART",
+            "product": "mint-floss-cp1"
+          }
+        },
+        "61c436ee-8742-4fca-86e0-d4c0c981882d": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/Untitled_design_-_2022-09-18T205606.190.png",
+            "heading": "Silicon Tongue Brush",
+            "description": "Clean your tongue in a way your toothbrush wouldn't be able to handle!",
+            "btn_txt": "ADD TO CART",
+            "product": "tongue-brush-hp1"
+          }
+        },
+        "07075b00-daa7-4012-a97f-219077e221a8": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/Untitled_415_x_645px.png",
+            "heading": "Stainless Steel Tongue Scraper",
+            "description": "Swipe away the bacteria on your tongue within seconds!",
+            "btn_txt": "Add to Cart",
+            "product": "stainless-steel-tongue-scraper-hp1"
+          }
+        }
+      },
+      "block_order": [
+        "b69584ff-d295-47b6-90e3-f3c38609163d",
+        "88dd904d-9df1-40db-8a34-24ce35a6c814",
+        "40c851f8-4aeb-444c-a03b-bbfdddb6a35f",
+        "product_RQbaCM",
+        "3f8496c9-a6e2-476d-9f46-d898314e2f59",
+        "49910852-279d-4960-a544-24b3ea853b3c",
+        "cfcd69f2-2321-4898-8b0e-7815dfa04f28",
+        "c3e46717-ebd5-4d74-a39a-c54c483caeca",
+        "61c436ee-8742-4fca-86e0-d4c0c981882d",
+        "07075b00-daa7-4012-a97f-219077e221a8"
+      ],
+      "settings": {
+        "color": "",
+        "family": "mono",
+        "heading": "Smile brighter with Smile Therapy’s expertly curated catalogue!",
+        "subheading": "",
+        "btn-color": "",
+        "btn-txt": "Show me everything!",
+        "collection-btn": "shopify://collections/shop-all"
+      }
+    },
+    "166242685262a76ffb": {
+      "type": "index-custom-section-bars",
+      "blocks": {
+        "6eaf84c8-a921-4ce8-a2fa-310f4f733c94": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "Free Express Delivery In Ireland",
+            "sub-title": "All orders placed by 4pm are shipped same day!"
+          }
+        },
+        "385a0f0a-12c7-4a21-8f2e-ed52e6273b42": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified",
+            "sub-title": "Safe, Tested & Certified!: All products are fully certified!"
+          }
+        },
+        "a4265b06-1a1f-4c7c-adda-14f8174fc1c3": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan",
+            "sub-title": "All products listed on Smile Therapy are certified Vegan!"
+          }
+        },
+        "a1c0969b-d14a-4c78-828d-d5c8431f9e56": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "30 Day Money Back Guarantee",
+            "sub-title": "Guaranteed results or get your money back."
+          }
+        },
+        "22e95418-0228-4460-ab48-71aaadf31d3b": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "500,000 + Brighter Smiles",
+            "sub-title": "We've transformed over 250,000 smiles!"
+          }
+        }
+      },
+      "block_order": [
+        "6eaf84c8-a921-4ce8-a2fa-310f4f733c94",
+        "385a0f0a-12c7-4a21-8f2e-ed52e6273b42",
+        "a4265b06-1a1f-4c7c-adda-14f8174fc1c3",
+        "a1c0969b-d14a-4c78-828d-d5c8431f9e56",
+        "22e95418-0228-4460-ab48-71aaadf31d3b"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_2.png"
+      }
+    },
+    "166251666774a7b426": {
+      "type": "index-custom-section-sale-banner",
+      "disabled": true,
+      "settings": {
+        "sale": "UP TO 50% OFF SALE NOW LIVE",
+        "sale-slogan": "ENDS IN",
+        "date": "29 October 2023",
+        "btn-txt": "click here to shop our sale",
+        "btn-url": "shopify://collections/all"
+      }
+    },
+    "1662503167d9a38129": {
+      "type": "index-custom-section-best-seller",
+      "settings": {
+        "bg-desktop": "shopify://shop_images/best-seller-bg_720eab17-2adb-4cda-9ee1-c2025d992cf0.png",
+        "bg-mobile": "shopify://shop_images/girl_with_smile.jpg",
+        "tag1": true,
+        "color1": "#1878b9",
+        "tag": "BEST SELLER",
+        "heading": "Have plaque, stain or cavity issues?",
+        "description": "That’s exactly why we introduced the Ultrasonic Tooth Cleaner — simply glide it over your teeth and let the advanced vibration technology help target buildup for a cleaner smile!",
+        "sale_tag1": true,
+        "sale_tag": "shopify://shop_images/tag.png",
+        "btn-color": "#211c1c",
+        "btn_txt": "rEMOVE MY PLAQUE NOW!",
+        "product": "ultrasonic-tooth-cleaner-hp1"
+      }
+    },
+    "1662494212cf27915a": {
+      "type": "index-custom-section-promotion",
+      "blocks": {
+        "699851a8-aa1d-49ed-98a9-e45846c179de": {
+          "type": "Promotions",
+          "settings": {
+            "bg": "shopify://shop_images/Teeth_Whitening_kit_mockup_with_BG_2.png",
+            "discount1": true,
+            "color1": "#0e1b4d",
+            "discount": "Convenient 10 Minute Treatments!",
+            "heading": "Advanced Teeth Whitening Kit",
+            "description": "<b>Professional level teeth whitening,\nfrom the comfort of your home.</b>",
+            "btn_txt": "ORDER NOW!",
+            "btn_url": "shopify://products/advanced-teeth-whitening-kit-tt1"
+          }
+        },
+        "feca4586-d653-43b1-9607-4a7807ff5d1f": {
+          "type": "Promotions",
+          "settings": {
+            "bg": "shopify://shop_images/Teeth_Whitening_Pen_with_background_2.png",
+            "discount1": true,
+            "color1": "",
+            "discount": "Instant Results - Whiten in less than a minute!",
+            "heading": "Teeth Whitening Pen",
+            "description": "<b> Whiten your teeth on the go!</b>",
+            "btn_txt": "Order now!",
+            "btn_url": "shopify://products/teeth-whitening-pen-hp1"
+          }
+        }
+      },
+      "block_order": [
+        "699851a8-aa1d-49ed-98a9-e45846c179de",
+        "feca4586-d653-43b1-9607-4a7807ff5d1f"
+      ],
+      "settings": {}
+    },
+    "1662507058551d6f80": {
+      "type": "index-custom-section-best-seller2",
+      "settings": {
+        "bg": "shopify://shop_images/instant-20-bg.png",
+        "tag1": true,
+        "color1": "#fafafa",
+        "tag": "SELLING FAST",
+        "sub-heading": "",
+        "heading": "We've taken flossing up a notch.",
+        "description": "Step up your oral health instantly when you switch to an electric water flosser for a more personalised clean, superior gum protection, and whole-mouth coverage.",
+        "product_image1": true,
+        "product_image": "shopify://shop_images/Untitled_design_-_2024-08-15T162046.610.png",
+        "btn_txt": "Buy Now",
+        "product": "water-flosser-pro"
+      }
+    },
+    "16624937391f9f6bc1": {
+      "type": "index-custom-section-reviews",
+      "blocks": {
+        "fcf944d9-45a2-49b5-bd3a-c278f7020b73": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark.png",
+            "content": "The colour corrector is a game changer! I literally see an improvement instantly. I highly recommend using it with a Bamboo Toothbrush (Prevents your brush turning purple)",
+            "review_star": true,
+            "review_name": "Claire. D",
+            "review_country": ""
+          }
+        },
+        "66ea88f3-1e81-492a-88ee-c22996747dc9": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark_e47e35c3-d871-46f7-bea1-1672e8733ec0.png",
+            "content": "Love this whole brand, the products are amazing. Ultrasonic Tooth Cleaner has been a game changer for the plaque on my teeth. 5* to Smile Therapy!",
+            "review_star": true,
+            "review_name": "Jaden. K",
+            "review_country": ""
+          }
+        },
+        "960e22d3-bc9f-4d4a-bc86-93ffbfee9637": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark_fb0cc711-a4ed-41c4-a100-dc42e88b8e8c.png",
+            "content": "Works like magic I love all the products, I'm a regular customer. For oral care this is the place to be. Highly recommend  A+++",
+            "review_star": true,
+            "review_name": "Stephanie. L",
+            "review_country": ""
+          }
+        },
+        "d6bf3531-f6a3-422d-a09d-b0751e9411aa": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark_070e0b90-8fbd-4f2e-bfa7-e40023915839.png",
+            "content": "I have been a customer for over a year now. I’m a customer because after all my research I found a whitening kit that doesn’t hurt. I have sensitive teeth. My teeth are much whiter while I don’t have to give up wine or coffee & tea.",
+            "review_star": true,
+            "review_name": "Momin. G",
+            "review_country": ""
+          }
+        },
+        "c5096898-190a-41e1-8a30-a83187ccfde2": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark_dd9726a4-1a92-4f41-aa55-d4124db11fbc.png",
+            "content": "I absolutely love Smile Therapy! Their products are amazing and the packaging is so chic! I also love how great the customer service team is. I highly recommend.",
+            "review_star": true,
+            "review_name": "Sienna. B",
+            "review_country": ""
+          }
+        },
+        "c0bbea66-bd00-485b-9f0d-6b8b013e0238": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark_a199593b-d4a3-4271-b012-0be339114d1d.png",
+            "content": "Recommended by a friend to the Teeth Whitening Kit after I pointed out how his teeth have become so clear and clean only to be directed here! Mid way through my journey and I can confirm this is the real deal! Great progress happy to share pics.",
+            "review_star": true,
+            "review_name": "Adam. A",
+            "review_country": ""
+          }
+        },
+        "7da9530d-bb34-4d32-8e92-b7fd0a0f7f98": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark_2222719b-12e8-462f-98bf-6bc9294912d1.png",
+            "content": "Wow, this has made a big difference in my life. It works so good. And the fact that customer service representative actually care about any concerns or issues you have goes a long ways.",
+            "review_star": true,
+            "review_name": "Antonio. L",
+            "review_country": ""
+          }
+        },
+        "af6701de-61d4-41c6-89d6-cab25a1f3f3b": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark_4470e044-3469-4d74-bb0e-8fe15a769439.png",
+            "content": "The teeth whitening strips are a game changer, easy to use and I have sensitive teeth (I don't feel a thing with these strips) I've tried many brands but Smile Therapy really does work, I will be trialing more products.",
+            "review_star": true,
+            "review_name": "Ryan. Q",
+            "review_country": ""
+          }
+        },
+        "7b9aa280-b1c3-4454-916f-b9fb00dc9a6c": {
+          "type": "Testimonial",
+          "settings": {
+            "quote1": true,
+            "quote": "shopify://shop_images/quoatation-mark_50153a6f-4c64-4831-85bb-34390262c122.png",
+            "content": "I've never experienced customer service on a level like Smile Therapy's - they genuinely care about my concerns and issues and deal with it immediately. They've earned a loyal customer for life.",
+            "review_star": true,
+            "review_name": "Melissa. Y",
+            "review_country": ""
+          }
+        }
+      },
+      "block_order": [
+        "fcf944d9-45a2-49b5-bd3a-c278f7020b73",
+        "66ea88f3-1e81-492a-88ee-c22996747dc9",
+        "960e22d3-bc9f-4d4a-bc86-93ffbfee9637",
+        "d6bf3531-f6a3-422d-a09d-b0751e9411aa",
+        "c5096898-190a-41e1-8a30-a83187ccfde2",
+        "c0bbea66-bd00-485b-9f0d-6b8b013e0238",
+        "7da9530d-bb34-4d32-8e92-b7fd0a0f7f98",
+        "af6701de-61d4-41c6-89d6-cab25a1f3f3b",
+        "7b9aa280-b1c3-4454-916f-b9fb00dc9a6c"
+      ],
+      "settings": {
+        "heading": "Read what our customers have to say!",
+        "review_all": true,
+        "rating": "4.6",
+        "Total_Review": "(8,891+ reviews)"
+      }
+    },
+    "1662501718ae80b8aa": {
+      "type": "index-custom-section-money-back-guarantee",
+      "blocks": {
+        "999471cc-e08d-4145-ae9a-b010cf312c2d": {
+          "type": "Button",
+          "settings": {
+            "btn_txt": "TEETH WHITENING",
+            "btn_url": "shopify://collections/teeth-whitening"
+          }
+        },
+        "a059f634-e4c4-4164-b17b-5afb53bcd87d": {
+          "type": "Button",
+          "settings": {
+            "btn_txt": "TEETH CLEANING",
+            "btn_url": "shopify://collections/daily-essentials"
+          }
+        },
+        "d5433f5a-26f7-417b-9f9f-ff92d1be792d": {
+          "type": "Button",
+          "settings": {
+            "btn_txt": "DAILY ORAL HYGIENE",
+            "btn_url": "shopify://collections/daily-essentials"
+          }
+        },
+        "5e276324-c036-40a1-9a34-54fd48d177b0": {
+          "type": "Button",
+          "settings": {
+            "btn_txt": "SHOP ALL PRODUCTS",
+            "btn_url": "shopify://collections/shop-all"
+          }
+        }
+      },
+      "block_order": [
+        "999471cc-e08d-4145-ae9a-b010cf312c2d",
+        "a059f634-e4c4-4164-b17b-5afb53bcd87d",
+        "d5433f5a-26f7-417b-9f9f-ff92d1be792d",
+        "5e276324-c036-40a1-9a34-54fd48d177b0"
+      ],
+      "settings": {
+        "bg-desktop": "shopify://shop_images/collection-cta-bg.png",
+        "bg-mobile": "shopify://shop_images/collection-cta-bg.png",
+        "tag1": true,
+        "color1": "#ffffff",
+        "tag": "What are your smile goals?",
+        "heading": "We've got a solution for every smile.",
+        "description": "",
+        "btn_show": true
+      }
+    },
+    "16624988494b33b521": {
+      "type": "index-custom-section-img-with-text",
+      "blocks": {
+        "44809b0d-f946-436e-a7ac-6bbc4566f0c8": {
+          "type": "Image-With-Text",
+          "settings": {
+            "bg": "shopify://shop_images/img-with-text-bg.png",
+            "bg_mobile": "shopify://shop_images/img-with-text-bg.jpg",
+            "heading": "Trusted Oral Care Company with 500,000 + customers worldwide",
+            "description": "<br><b> Join the Smile Therapy revelation with guaranteed results on all our products. With over 500,000 + customers worldwide we're taking the oral care industry by storm!</b>",
+            "color_description": "#000000",
+            "btn_txt": "I'm ready to improve my smile - SHOP NOW!",
+            "btn_url": "shopify://collections/shop-all"
+          }
+        },
+        "5af8fa33-f1b3-4bff-a763-6724554ad37e": {
+          "type": "Image-With-Text",
+          "disabled": true,
+          "settings": {
+            "heading": "<b> Not sure what you need?</b>",
+            "description": "<b><b> Take our 30 second quiz and allow us to personalise products catered to your needs instantly!</b></b>",
+            "color_description": "#000000",
+            "btn_txt": "<b> TAKE A 30 SECOND QUIZ NOW</b>",
+            "btn_url": "https://6toothcleaner.myshopify.com/tools/perfect-product-finder/smile-therapy-quiz"
+          }
+        }
+      },
+      "block_order": [
+        "44809b0d-f946-436e-a7ac-6bbc4566f0c8",
+        "5af8fa33-f1b3-4bff-a763-6724554ad37e"
+      ],
+      "settings": {}
+    },
+    "1662509238bc63f1ae": {
+      "type": "index-custom-section-blog",
+      "blocks": {
+        "cdd0190f-f222-454c-95d8-dbb834fc7324": {
+          "type": "Blogs",
+          "settings": {
+            "blog_date": "Stephen Dean",
+            "blog_heading": "How to whiten my teeth?",
+            "blog_url": "shopify://blogs/news/natural-ways-to-whiten-your-teeth-at-home"
+          }
+        },
+        "add6b444-f0ee-49fa-bcb1-0d0d99cb5dc8": {
+          "type": "Blogs",
+          "settings": {
+            "blog_date": "Alexendar Sean",
+            "blog_heading": "The power of the V34 Colour Corrector",
+            "blog_url": "shopify://blogs/news/the-power-of-v34-colour-corrector"
+          }
+        },
+        "6b209dae-069d-43b6-8839-8daded2fb213": {
+          "type": "Blogs",
+          "settings": {
+            "blog_date": "Kienna Lore",
+            "blog_heading": "A Good Daily Night Routine",
+            "blog_url": "shopify://blogs/news/a-good-daily-night-routine"
+          }
+        },
+        "081516fa-236f-4121-8ac7-c36c9c76ed86": {
+          "type": "Blogs",
+          "settings": {
+            "blog_date": "Ference Kane",
+            "blog_heading": "Smile's Research & Development Team!",
+            "blog_url": "shopify://blogs/news/smile-therapys-research-development-team"
+          }
+        },
+        "680e8fe4-d54a-4db4-bca7-1313c1402763": {
+          "type": "Blogs",
+          "settings": {
+            "blog_date": "Dustin Wade",
+            "blog_heading": "Ultrasonic Tooth Cleaner vs Manual Scaling",
+            "blog_url": "shopify://blogs/news/ultrasonic-tooth-cleaner-vs-manual-scaling"
+          }
+        }
+      },
+      "block_order": [
+        "cdd0190f-f222-454c-95d8-dbb834fc7324",
+        "add6b444-f0ee-49fa-bcb1-0d0d99cb5dc8",
+        "6b209dae-069d-43b6-8839-8daded2fb213",
+        "081516fa-236f-4121-8ac7-c36c9c76ed86",
+        "680e8fe4-d54a-4db4-bca7-1313c1402763"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Want a good read? Read our blogs!",
+        "description": "Looking to learn a few trips and tricks to keep your teeth healthy and clean?",
+        "btn-txt": "Read all Blog",
+        "btn-url": "shopify://blogs/news"
+      }
+    },
+    "166249690220c7a383": {
+      "type": "index-custom-section-promotion",
+      "blocks": {
+        "efe18d67-a0ad-4a17-98fe-f10303f0797e": {
+          "type": "Promotions",
+          "settings": {
+            "bg": "shopify://shop_images/Untitled_design_-_2024-08-15T164031.675.png",
+            "discount1": true,
+            "color1": "#26cfd7",
+            "discount": "40% OFF",
+            "heading": "Electric Toothbrush",
+            "description": "<b> <i>9 OUT OF 10 DENTISTS RECOMMEND</i></b>",
+            "btn_txt": "order now",
+            "btn_url": "shopify://products/sonic-electric-toothbrush-cp1"
+          }
+        },
+        "f757bf02-4bd4-4618-a109-2da58fe1bb2c": {
+          "type": "Promotions",
+          "settings": {
+            "bg": "shopify://shop_images/promotion-blk-4.png",
+            "discount1": true,
+            "color1": "#000000",
+            "discount": "THE ULTIMATE DENTAL KIT",
+            "heading": "Professional Cleaning Kit",
+            "description": "<b> TAKE YOUR DAILY ROUTINE TO A NEW LEVEL WITH A PROFESSIONAL HOME DENTAL KIT</b>",
+            "btn_txt": "SHOP NOW",
+            "btn_url": "shopify://products/electric-dental-kit-hp1"
+          }
+        }
+      },
+      "block_order": [
+        "efe18d67-a0ad-4a17-98fe-f10303f0797e",
+        "f757bf02-4bd4-4618-a109-2da58fe1bb2c"
+      ],
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "1662408039b6d761a1",
+    "16624171275daadf66",
+    "16624209762ef63d20",
+    "166242685262a76ffb",
+    "166251666774a7b426",
+    "1662503167d9a38129",
+    "1662494212cf27915a",
+    "1662507058551d6f80",
+    "16624937391f9f6bc1",
+    "1662501718ae80b8aa",
+    "16624988494b33b521",
+    "1662509238bc63f1ae",
+    "166249690220c7a383"
+  ]
+}

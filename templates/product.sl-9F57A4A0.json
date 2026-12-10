@@ -1,0 +1,327 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_fecMge": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "629dcd9c-001d-4602-bdc4-ee2fca07367a": {
+          "type": "methods",
+          "disabled": true,
+          "settings": {
+            "clearpay_text": "or 4 interest-free payments of £7.50 with",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "4b5187ef-6563-4eaf-8d8d-6415e52c432d": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify:\/\/shop_images\/Untitled_design_88.png",
+            "first_tag": "BUY 2 FOR €59.99! JUST ADD 2 TO CART *DISCOUNT APPLIED*",
+            "second_tag": ""
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_fecMge",
+        "price",
+        "629dcd9c-001d-4602-bdc4-ee2fca07367a",
+        "4b5187ef-6563-4eaf-8d8d-6415e52c432d",
+        "caption",
+        "rating",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 20,
+        "padding_bottom": 12
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"DENTIST SAID MY CHILDRENS TEETH HAVE IMPROVED SO MUCH - THE ONLY CHANGE? THIS WATER FLOSSER!\"<\/p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Leah. T <\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Benefits & Features:",
+            "icon": "lightning_bolt",
+            "row_content": "<p>✔️ Gentle cleaning that helps reduce buildup and support daily oral care<br\/>✔️ Recommended for children ages 5 years and older<br\/>✔️ Fun and vibrant design that makes kids excited about oral care<br\/>✔️ Multiple nozzles for tailored cleaning that meets every need<br\/>✔️ High-pressure technology designed for hard-to-reach areas, including around braces<br\/>✔️ Supports a consistent care routine while being gentle on soft gums<br\/>✔️ Encourages positive oral hygiene habits<br\/>✔️ Extra-long battery life — over 4 weeks of use on a single charge<br\/>✔️ User-friendly controls for easy operation<br\/>✔️ Portable and convenient for home or travel<br\/>✔️ Boosts confidence with a fresher mouth and brighter-looking smile<br\/>✔️ Gives parents peace of mind with its kid-friendly, effective design (trusted by 20,000+ parents)<\/p>",
+            "page": ""
+          }
+        },
+        "4e1e68e5-34de-4433-a8e4-3c411e567aaf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "box",
+            "row_content": "<p>Each package contains:<\/p><p>1x Kids Sonic Water Flosser <\/p><p>4x Nozzle Heads (Cleaning Nozzle, Pressure Nozzle, Orthodontic Nozzle, Tongue Nozzle) <\/p><p>1x USB Charging Cable <\/p><p>1x Manual<\/p><p>1x Smile Therapy Gift Box<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Specification",
+            "icon": "clipboard",
+            "row_content": "<ul><li>Recommended Age: 5-16 years of age<\/li><li>Tank Size: 230ML <\/li><li>Material: BPA-Free Plastic<\/li><li>100% Waterproof<\/li><li>Up to 1000 pulses per minute (safe for children)<\/li><li>3 Modes<\/li><li>1 year warranty<\/li><li>Charging time: 4 hours<\/li><li>CE & UL Certified<\/li><\/ul>",
+            "page": ""
+          }
+        },
+        "dc156c5a-46c9-43e5-acbd-475340353fc0": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "How to use the electric dental cleaning kit?",
+            "icon": "washing",
+            "row_content": "<p>1. Select your desired attachment based on your oral needs.<\/p><p>2. Turn on the device and alter between modes based on your cleaning needs.<\/p><p>3. Alter between heads if necessary.<\/p><p>4. Clean the device and the tip after use. <\/p>",
+            "page": ""
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "How do I deep clean the Electric Toothbrush",
+            "icon": "check_mark",
+            "row_content": "<p>1) Remove the brush head.<\/p><p>2) Rinse the bottom of the brush head with warm water.<\/p><p>3) Rinse the metal shaft area with warm water.<\/p><p>4) Clean the bottom of the toothbrush handle with a damp cotton swab to remove any residue.<\/p><p>5) Wipe the entire surface of the handle with a wet cloth.<\/p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cautions",
+            "icon": "leaf",
+            "row_content": "<p>✘ Not recommended for children aged 4 or younger.<br\/><br\/>✘ Avoid using hot or boiling water in the water reservoir to prevent potential burns or damage to the device.<br\/><br\/>✘ Do not direct the water jet at your eyes or ears to avoid injury or discomfort.<br\/><br\/>✔ Only buy certified Water Flossers.<br\/><br\/>✔ Please make sure to wash your mouth with warm water after use.<\/p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Instructions & Tips",
+            "icon": "question_mark",
+            "row_content": "<p><strong>Charge Your Flosser<\/strong>: Make sure your Water Flosser is fully charged. A quick full charge will last for several weeks!<br\/><\/p><ol><li><strong>Fill the Tank<\/strong>: Add lukewarm water to the 230 ml water tank for a comfortable experience.<br\/><\/li><li><strong>Aim the Tip<\/strong>: Point the 360-degree tip directly into your mouth for effective cleaning.<br\/><\/li><li><strong>Turn It On<\/strong>: Power up your device and choose your preferred mode—there are three options available. We suggest starting with the lowest setting (to begin with).<br\/><\/li><li><strong>Target Those Tough Spots<\/strong>: Focus on hard-to-reach areas to ensure a thorough clean.<\/li><\/ol><p>For best results, we recommend using the Water Flosser before brushing your teeth. This helps remove food particles and debris, making brushing more effective. Getting kids into this habit will significantly improve their oral hygiene<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "4e1e68e5-34de-4433-a8e4-3c411e567aaf",
+        "collapsible-row-1",
+        "dc156c5a-46c9-43e5-acbd-475340353fc0",
+        "2eef6090-250f-48ad-a4ec-4aacca83c975",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "collapsible-row-0"
+      ],
+      "settings": {
+        "caption": "KIDS SONIC 4-IN-1 WATER FLOSSER",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 32
+      }
+    },
+    "16631668754f796b02": {
+      "type": "index-custom-section-bars",
+      "blocks": {
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify:\/\/shop_images\/feat-icon-2.png",
+            "title": "Free Ireland<br> Delivery",
+            "sub-title": ""
+          }
+        },
+        "af983e68-10ac-4309-949d-5ca21cea51e7": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify:\/\/shop_images\/feat-icon-1.png",
+            "title": "Safe, Tested <br>& Certified!",
+            "sub-title": ""
+          }
+        },
+        "526109f0-884e-4674-800b-e3b3f978d9a5": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify:\/\/shop_images\/feat-icon-3.png",
+            "title": "100% Vegan<br> Certified",
+            "sub-title": ""
+          }
+        },
+        "9518564d-3948-4496-b9b7-11e23a5ef137": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify:\/\/shop_images\/feat-icon-4.png",
+            "title": "30 Day Money Back  Guarantee",
+            "sub-title": ""
+          }
+        },
+        "fd363c03-b8d7-47ef-9260-25049ad70c98": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify:\/\/shop_images\/feat-icon-5.png",
+            "title": "250,000+ Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70",
+        "af983e68-10ac-4309-949d-5ca21cea51e7",
+        "526109f0-884e-4674-800b-e3b3f978d9a5",
+        "9518564d-3948-4496-b9b7-11e23a5ef137",
+        "fd363c03-b8d7-47ef-9260-25049ad70c98"
+      ],
+      "settings": {
+        "bg": "shopify:\/\/shop_images\/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_3.png"
+      }
+    },
+    "1664872804da9fcc65": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_YV3BeJ": {
+          "type": "shopify:\/\/apps\/judge-me-reviews\/blocks\/review_widget\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_YV3BeJ"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "rich-text-0",
+    "collapsible-content",
+    "16631668754f796b02",
+    "1664872804da9fcc65",
+    "product-recommendations"
+  ]
+}

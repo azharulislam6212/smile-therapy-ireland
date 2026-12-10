@@ -1,0 +1,328 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_fecMge": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "629dcd9c-001d-4602-bdc4-ee2fca07367a": {
+          "type": "methods",
+          "disabled": true,
+          "settings": {
+            "clearpay_text": "or 4 interest-free payments of £7.50 with",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "4b5187ef-6563-4eaf-8d8d-6415e52c432d": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88.png",
+            "first_tag": "OUR BIGGEST SALE YET | FREE IRELAND DELIVERY",
+            "second_tag": ""
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_fecMge",
+        "price",
+        "629dcd9c-001d-4602-bdc4-ee2fca07367a",
+        "4b5187ef-6563-4eaf-8d8d-6415e52c432d",
+        "caption",
+        "rating",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 20,
+        "padding_bottom": 12
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>‘I am beyond happy. My kids love it and their teeth have never been cleaner. I was skeptical about the quality of the bristles but they are soft and clean perfectly which is what I was really looking for.’<br/></p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Anna S.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Features:",
+            "icon": "lightning_bolt",
+            "row_content": "<p>✓ Compatible with the Smile Therapy 5-in-1 Oscillating Electric Toothbrush<br/>✓ Designed for 5 brushing modes, no need to switch heads<br/>✓ Angled bristles reach deep into tight spaces and hard-to-reach areas<br/>✓ Gentle on gums, tough on plaque and stains<br/>✓ Easy to rinse, quick to replace, always ready to refresh your routine<br/>✓ Keeps your brushing experience effective, hygienic, and consistently clean</p>",
+            "page": ""
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "box",
+            "row_content": "<ul><li>1x Oscillating 3-in-1 Kids Electric Toothbrush</li><li>3x Brush Heads</li><li>1x USB-C Charging Cable</li><li>1x User Manual</li><li>1x Travel case</li><li>1x Sticker</li></ul>",
+            "page": ""
+          }
+        },
+        "4e1e68e5-34de-4433-a8e4-3c411e567aaf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": " How to Use",
+            "icon": "clipboard",
+            "row_content": "<ol><li><strong>Prep:</strong> Wet bristles and apply toothpaste.<br/></li><li><strong>Power On: </strong>Choose brushing mode.<br/></li><li><strong>Brush Smart:</strong> Gentle brushing, guided by 30-second pulses.<br/></li><li><strong>Auto Stop:</strong> Shuts off after 2 minutes.<br/></li><li><strong>Clean Up:</strong> Rinse brush head and let it air dry.</li></ol>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Why Choose the 3-in-1 Kids Brush?",
+            "icon": "question_mark",
+            "row_content": "<ul><li>Designed specifically for ages 3–12</li><li>Encourages healthy brushing habits</li><li>Gentle on gums, tough on plaque</li><li>Fun and easy to use. Kids actually look forward to brushing</li></ul>",
+            "page": ""
+          }
+        },
+        "dc156c5a-46c9-43e5-acbd-475340353fc0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Long-Lasting Battery",
+            "icon": "star",
+            "row_content": "<ul><li>Up to 3 weeks use per charge</li><li>Quick, convenient USB-C charging</li></ul>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Made for Kids (Aged 3–12)",
+            "icon": "ruler",
+            "row_content": "<p>Safe, gentle, and fun. Perfect start to healthy habits.</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Smart 2-Min Timer",
+            "icon": "heart",
+            "row_content": "<p><strong>2-Minute Auto Shutoff</strong>ensures proper brushing time<br/><strong><br/>30-Second Quad Alerts</strong>guide kids through all 4 quadrants</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "2eef6090-250f-48ad-a4ec-4aacca83c975",
+        "4e1e68e5-34de-4433-a8e4-3c411e567aaf",
+        "collapsible-row-1",
+        "dc156c5a-46c9-43e5-acbd-475340353fc0",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "collapsible-row-0"
+      ],
+      "settings": {
+        "caption": "Oscillating 3-In-1 Kids Electric Toothbrush",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 32
+      }
+    },
+    "16631668754f796b02": {
+      "type": "index-custom-section-bars",
+      "blocks": {
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "Free Ireland<br> Delivery",
+            "sub-title": ""
+          }
+        },
+        "af983e68-10ac-4309-949d-5ca21cea51e7": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested <br>& Certified!",
+            "sub-title": ""
+          }
+        },
+        "526109f0-884e-4674-800b-e3b3f978d9a5": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan<br> Certified",
+            "sub-title": ""
+          }
+        },
+        "9518564d-3948-4496-b9b7-11e23a5ef137": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "30 Day Money Back  Guarantee",
+            "sub-title": ""
+          }
+        },
+        "fd363c03-b8d7-47ef-9260-25049ad70c98": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "500,000 + Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70",
+        "af983e68-10ac-4309-949d-5ca21cea51e7",
+        "526109f0-884e-4674-800b-e3b3f978d9a5",
+        "9518564d-3948-4496-b9b7-11e23a5ef137",
+        "fd363c03-b8d7-47ef-9260-25049ad70c98"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_3.png"
+      }
+    },
+    "1664872804da9fcc65": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_YV3BeJ": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_YV3BeJ"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "rich-text-0",
+    "collapsible-content",
+    "16631668754f796b02",
+    "1664872804da9fcc65",
+    "product-recommendations"
+  ]
+}

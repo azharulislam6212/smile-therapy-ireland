@@ -1,0 +1,59 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "16624209762ef63d20": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "7f9d8fa6-7183-48cb-b534-07bc1c71d52c": {
+          "type": "Product",
+          "settings": {
+            "img": "shopify://shop_images/Untitled_520_x_1180px_2.png",
+            "heading": "Dental 4-in-1 Water Flosser",
+            "description": "Remove bacteria deep between teeth and below gum-line where traditional flossing cant reach.",
+            "btn_txt": "ADD TO CART",
+            "product": "water-flosser"
+          }
+        }
+      },
+      "block_order": [
+        "b69584ff-d295-47b6-90e3-f3c38609163d",
+        "40c851f8-4aeb-444c-a03b-bbfdddb6a35f",
+        "3f8496c9-a6e2-476d-9f46-d898314e2f59",
+        "49910852-279d-4960-a544-24b3ea853b3c",
+        "cfcd69f2-2321-4898-8b0e-7815dfa04f28",
+        "7f9d8fa6-7183-48cb-b534-07bc1c71d52c",
+        "c3e46717-ebd5-4d74-a39a-c54c483caeca",
+        "88dd904d-9df1-40db-8a34-24ce35a6c814",
+        "61c436ee-8742-4fca-86e0-d4c0c981882d",
+        "07075b00-daa7-4012-a97f-219077e221a8"
+      ]
+    }
+  },
+  "order": [
+    "1662408039b6d761a1",
+    "16624171275daadf66",
+    "16624209762ef63d20",
+    "166242685262a76ffb",
+    "1662503167d9a38129",
+    "1662494212cf27915a",
+    "1662507058551d6f80",
+    "16624937391f9f6bc1",
+    "1662501718ae80b8aa",
+    "16624988494b33b521",
+    "1662509238bc63f1ae",
+    "166249690220c7a383"
+  ]
+}

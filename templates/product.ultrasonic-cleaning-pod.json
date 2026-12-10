@@ -1,0 +1,397 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "loox-rating": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-rating/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "contentSize": 16,
+            "pattern": "",
+            "hideText": false,
+            "alignment": "",
+            "layout": "",
+            "textColor": "",
+            "starColor": "",
+            "showAllReviews": false,
+            "looxOpenFloatingWidget": false,
+            "emptyRatingWidget": false
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "custom_tags_m4yAMn": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88_6b66167e-6a6e-40c8-a6c1-961155586638.png",
+            "first_tag": "OUR BIGGEST SALE YET | FREE IRELAND DELIVERY | NO MINIMUM SPEND",
+            "second_tag": ""
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "a9b4a6b1-0510-4a35-9585-e3c2b9c417d2": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "rating",
+        "loox-rating",
+        "price",
+        "custom_tags_m4yAMn",
+        "caption",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "a9b4a6b1-0510-4a35-9585-e3c2b9c417d2"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_YrqdQH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TjQeQx": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"THIS IS BY FAR THE BEST RETAINER CLEANER I'VE EVER HAD, I LITERALLY SEE A SPOTLESS CLEAN EVERY SINGLE TIME!\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text_WBhpR7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Maria. L</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TjQeQx",
+        "text_WBhpR7"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Features:",
+            "icon": "lightning_bolt",
+            "row_content": "<p>✔ 45,000Hz Ultrasonic Cleaning – High-frequency waves help lift surface stains, buildup, and odour with precision<br/>✔ UV Function – Supports hygienic cleaning using UV light technology<br/>✔ Quick 5-Minute Cycle – Efficient cleaning in minutes<br/>✔ Compact Modern Design – Space-saving and sleek<br/>✔ Non-Abrasive – Gentle yet effective on all dental appliances & even home items<br/>✔ Wide Compatibility – Ideal for retainers, aligners, dentures, and household accessories<br/>✔ Quiet Operation – Enjoy powerful cleaning with minimal noise<br/>✔ Automatic Shut-off – Turns off automatically after cleaning<br/>✔ Durable Build – High-quality materials ensure long-lasting use<br/>✔ Energy Efficient – Consumes minimal power (rated A++)</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Benefits",
+            "icon": "heart",
+            "row_content": "<p>✔️ Enjoy a fresher, cleaner feeling from your sparkling dental appliances<br/>✔️ Support daily oral hygiene by helping reduce buildup on your appliances<br/>✔️ Save money by extending the life of your retainers, aligners, or dentures<br/>✔️ Feel confident knowing your appliances are visibly clean and fresh<br/>✔️ Help reduce surface stains and discolouration for a clear appearance<br/>✔️ Minimise unpleasant odours, leaving your appliances feeling fresh<br/>✔️ Spend less time cleaning and more time enjoying your day<br/>✔️ Travel with ease thanks to its portable design, ensuring clean appliances anywhere<br/>✔️ Reduce the need for professional cleaning with convenient at-home use<br/>✔️ UV function adds an extra touch of hygienic care to your cleaning routine</p>",
+            "page": ""
+          }
+        },
+        "dc156c5a-46c9-43e5-acbd-475340353fc0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Modes",
+            "icon": "question_mark",
+            "row_content": "<p><strong>Short Clean Cycle (5 Minutes)</strong></p><ul><li><strong>Purpose:</strong> Designed for delicate items such as retainers, aligners, and other soft dental appliances. Temperatures can reach up to 55°C.</li><li><strong>How to Use:<br/></strong> • Ensure the device is in standby mode (white ring light). Pour clean room temperature water <br/> • <em>Short press</em> the main power button once — the ring light will turn <strong>blue</strong>, indicating the 5-minute cycle has started.<br/> • Allow at least 30 minutes between cycles to prevent overheating.</li><li><strong>Key Benefit:</strong> Offers a gentle clean to help remove debris and surface build-up without risking heat damage to soft plastics.</li></ul><p><strong>Long Clean Cycle (10 Minutes)</strong></p><ul><li><strong>Purpose:</strong> Recommended for more durable items such as <strong>metal jewellery or keys</strong></li><li><strong>How to Use:<br/></strong> • From standby mode (white ring light), <em>press and hold</em> the main power button — the ring light will <strong>flash blue</strong>, indicating the 10-minute cycle has started. Temperatures can reach up to 60°C.<br/> • Avoid using this mode for plastic or heat-sensitive items. Let the device cool fully between cycles - at least 30 minutes.</li><li><strong>Key Benefit:</strong> Provides a deeper clean for tougher, solid items that can tolerate extended exposure to warm water.</li></ul><h4><strong>UV Sterilisation Mode</strong></h4><ul><li><strong>Purpose:</strong> Adds an extra sterilisation step using UV light to support hygiene.<br/><strong>How to Use:<br/></strong> • After the cleaning cycle ends, <em>press the button on the top of the lid</em>.<br/> • The button will light <strong>green</strong> to indicate the UV mode is active.<br/> • UV only activates when the lid is closed and the lights are facing downward.</li></ul><p><strong>Key Benefit:</strong> Enhances cleanliness by introducing UV sterilisation to help reduce surface-level bacteria.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "box",
+            "row_content": "<p>Each package includes:</p><p>1x Ultrasonic Denture Cleaning Pod</p><p>6x Cleaning Tablets </p><p>1x USB-C Cable & Plug</p><p>1x Cleaning Basket</p><p>1x UV Sterilisation Lid</p><p>1x Manual</p><p>1x Smile Therapy Gift Box</p>",
+            "page": ""
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Specification",
+            "icon": "chat_bubble",
+            "row_content": "<p><strong>Ultrasonic Frequency</strong>: 45,000HZ<br/><br/><strong>Power</strong>: 24W<br/><br/><strong>Capacity</strong>: 200mL<br/><br/><strong>Cleaning Time</strong>: 5 minutes<br/><br/><strong>UV Sterilisation Time</strong>: 5 minutes<br/><br/><strong>Tank Size</strong>: 78 x 78 x 40 mm<br/><br/><strong>Product Size</strong>: 107 x 107 x 94.5 mm<br/><br/><strong>Rated Voltage</strong>: 12V / 2A<br/><br/><strong>Charging Port</strong>: Type-C<br/><br/><strong>Material</strong>: Stainless steel tank, ABS plastic exterior</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cautions",
+            "icon": "clipboard",
+            "row_content": "<p><strong>IMPORTANT:</strong>Please read and follow all instructions carefully. Failure to follow these guidelines can cause the device to overheat. Internal temperatures may rise close to 60°C, potentially damaging your dental appliances.<br/><br/>❌ Do not use corrosive or hot liquids for cleaning.</p><p>❌ Avoid exposing the UV light directly to your skin or eyes.</p><p>❌ Aligners, retainers, and veneers may warp or discolour under these temperatures. Check with your dentist before use. We are not liable for damage to heat-sensitive items.</p><p>✔️ Use clean water for each cycle to ensure optimal results.</p><p>✔️ Use room temperature water 20 - 22°C.</p><p>✔️ Allow the device to cool down for at least 30 minutes between uses to prevent overheating.</p><p>✔️ Store the device in a dry, cool place after use for longevity.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_34fnPk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Instructions & Tips",
+            "icon": "question_mark",
+            "row_content": "<p>1. Fill the tank with clean water and add the cleaning tablet.</p><p>2. Place your dental appliance inside the tank.</p><p>3. Press the power button to start the ultrasonic cleaning.</p><p>4. Wait 5 minutes for the cleaning and UV sterilisation to complete.</p><p>5. Remove the appliance, rinse with water, and dry the device.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_DV3bUA": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What can I use the Pod to clean?",
+            "icon": "return",
+            "row_content": "<p>The Ultrasonic Pod has been specifically designed to clean a wide range of oral appliances such as:<br/></p><ul><li>Aligner/Invisalign</li><li>Retainers</li><li>Mouth Guards</li><li>Dentures</li><li>Night Guards</li><li>Whitening Trays</li><li>Toothbrush Attachment Heads</li><li>Sports Guards</li><li>Dental Implants</li></ul><p>Not limited to dental appliances, the Pod can also be used for cleaning household items!</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "collapsible-row-1",
+        "dc156c5a-46c9-43e5-acbd-475340353fc0",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "2eef6090-250f-48ad-a4ec-4aacca83c975",
+        "collapsible-row-0",
+        "collapsible_row_34fnPk",
+        "collapsible_row_DV3bUA"
+      ],
+      "settings": {
+        "caption": "Ultrasonic Denture Cleaning Pod Pro",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 32
+      }
+    },
+    "16631668754f796b02": {
+      "type": "index-custom-section-bars",
+      "blocks": {
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "Free Ireland Delivery",
+            "sub-title": ""
+          }
+        },
+        "af983e68-10ac-4309-949d-5ca21cea51e7": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "526109f0-884e-4674-800b-e3b3f978d9a5": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan<br> Certified",
+            "sub-title": ""
+          }
+        },
+        "9518564d-3948-4496-b9b7-11e23a5ef137": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "30 Day Money Back  Guarantee",
+            "sub-title": ""
+          }
+        },
+        "fd363c03-b8d7-47ef-9260-25049ad70c98": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "250,000+ Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70",
+        "af983e68-10ac-4309-949d-5ca21cea51e7",
+        "526109f0-884e-4674-800b-e3b3f978d9a5",
+        "9518564d-3948-4496-b9b7-11e23a5ef137",
+        "fd363c03-b8d7-47ef-9260-25049ad70c98"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_3.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"EASY TO USE, AFFORDABLE AND DOES EXACTLY WHAT IT SAYS. GREAT PRODUCT AND SERVICE, THANKS SMILE THERAPY &lt;3\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Mikaila. S</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-1",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 16
+      }
+    },
+    "166469373771a677b6": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_hdKVzG": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_hdKVzG"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "17496560180b1e335e": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_AnTUaM": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_AnTUaM"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "loox-product-reviews-app-section": {
+      "type": "apps",
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_YrqdQH",
+    "collapsible-content",
+    "16631668754f796b02",
+    "product-recommendations",
+    "rich-text-0",
+    "166469373771a677b6",
+    "17496560180b1e335e",
+    "loox-product-reviews-app-section"
+  ]
+}

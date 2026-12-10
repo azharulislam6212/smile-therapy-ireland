@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.water-flosser-pro.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "629dcd9c-001d-4602-bdc4-ee2fca07367a": {
+          "settings": {
+            "clearpay_text": "or 4 interest-free payments of £8.75 with"
+          }
+        },
+        "4b5187ef-6563-4eaf-8d8d-6415e52c432d": {
+          "settings": {
+            "first_tag": "SPECIAL DEAL: BUY 2 FOR £59.99 <br>BUY 3 FOR 84.99 | BUY 4 FOR £104.99 | JUST ADD TO CART!"
+          }
+        },
+        "variant_picker": {
+          "settings": {
+            "picker_type": "button"
+          }
+        }
+      }
+    },
+    "rich-text-0": {
+      "settings": {},
+      "blocks": {
+        "heading": {
+          "settings": {
+            "heading": "<p>\"PREMIUM IS AN UNDERSTATEMENT! AMAZING FLOSSER WISH I HAD THIS SOONER, SO MUCH BITS AND JUNKS COMES OUT!\"</p>"
+          }
+        },
+        "text": {
+          "settings": {
+            "text": "<p>- Mario. W</p>"
+          }
+        }
+      }
+    },
+    "collapsible-content": {
+      "settings": {
+        "caption": "WATER FLOSSER PRO"
+      },
+      "blocks": {
+        "collapsible-row-3": {
+          "settings": {
+            "row_content": "<p>✓ Ensures uninterrupted freshness for your mouth.<br/>✓ Utilises smart leak-proof technology to prevent water spills.<br/>✓ Features a long-lasting battery for extended usage.<br/>✓ Offers personalised care with five distinct modes.<br/>✓ Provides thorough cleaning with a 360° twirling tip.<br/>✓ Incorporates anti-gravity smart technology for enhanced performance.<br/>✓ Helps achieve a brighter, healthier smile.<br/>✓ Makes flossing engaging and eliminates boredom.<br/>✓ Suitable for users aged 12 and above.<br/>✓ Includes versatile attachments for comprehensive oral care.<br/>✓ Delivers up to 1200 pulses per minute for effective cleaning.<br/>✓ Designed with a gravity ball for efficient water flow.<br/>✓ Removes plaque and stains effectively.<br/>✓ Supports USB-C fast charging for convenience.<br/>✓ Cleans efficiently around braces and dental work.<br/>✓ Keeps gums healthy and fresh.<br/>✓ Equipped with a 300ml large water tank for uninterrupted use.<br/>✓ Demonstrates 16 times better performance than manual flossing.<br/>✓ Boasts the largest water tank on the market.<br/>✓ Works seamlessly with braces, implants, or other dental work.</p>"
+          }
+        },
+        "4e1e68e5-34de-4433-a8e4-3c411e567aaf": {
+          "settings": {
+            "row_content": "<ul><li>Clinically proven up to 63% more effective than traditional dental floss and up to 71% more effective than other market Water Flossers.</li></ul><p></p><ul><li>Removes up to 99.9% of plaque from treated areas in just 3 seconds, as proven in laboratory tests.</li></ul><p></p><ul><li>Orthodontic Tip is up to 3 times more effective than dental floss for cleaning around braces and veneers.</li></ul><p></p><ul><li>Reaches deep between teeth and below the gumline, where brushing and traditional flossing can't reach.</li></ul><p></p><ul><li>Provides a gentle massage to stimulate and improve gum circulation.</li></ul><p></p><ul><li>Suitable for individuals with implants, crowns, bridges, and veneers.</li></ul><p></p><ul><li>Leaves your mouth feeling incredibly fresh and clean.</li></ul>"
+          }
+        },
+        "collapsible-row-1": {
+          "settings": {
+            "row_content": "<ul><li>Water Flosser Pro</li><li>Premium Travel Carry Case</li><li>1x Tongue Scrapper Tip</li><li>1x Orthodontic Tip</li><li>1x Periodontal Tip</li><li>2x Standard Jet Tip</li><li>USB Charging Cable</li><li>Manual</li><li>Smile Therapy Packaging Box</li></ul>"
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "settings": {
+            "row_content": "<p>✘ Not recommended for children under the age of 5.</p><p>✘ Avoid using hot or boiling water in the water reservoir to prevent potential burns or damage to the device.</p><p>✘ Do not direct the water jet at your eyes or ears to avoid injury or discomfort.</p><p>✔ Only buy CE & UL certified Water Flossers, *we are CE & UL certified*</p><p>✔ Please make sure to wash your mouth with warm water after use.</p><p>✔ Children should only use the water flosser pro under adult supervision to ensure proper usage and prevent accidents.</p>"
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "settings": {
+            "row_content": "<p>Simply ensure you have charged your Water Flosser, one quick full charge will last you a few weeks!</p><p>1. Place water into the 300ml water tank, we recommend lukewarm. </p><p>2. Aim the 360 tip directly into your mouth.</p><p>3. Turn on your device and select the mode you would like, whether weak or full blast (5 modes) we recommend starting low.</p><p>4. Target those hard to reach areas </p><p>We recommend using the Water Flosser <strong>prior to toothbrushing</strong>: Removing food and debris enhances the effectiveness of both toothbrushing and toothpaste. Instructing patients to use it first improves compliance.</p>"
+          }
+        }
+      }
+    }
+  }
+}

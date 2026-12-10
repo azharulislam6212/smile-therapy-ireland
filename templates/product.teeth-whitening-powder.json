@@ -1,0 +1,339 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_jxdz4E": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "acdfbebd-2671-4eec-8eb0-efc29484d54a": {
+          "type": "methods",
+          "disabled": true,
+          "settings": {
+            "clearpay_text": "or 4 interest-free payments of £10 with",
+            "klarna_text": "or pay later, get it tomorrow with"
+          }
+        },
+        "fa23c5b4-2eed-4884-9e8e-3a54827e4078": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88.png",
+            "first_tag": "BUY 2 FOR €104.99! JUST ADD 2 TO CART *DISCOUNT APPLIED*",
+            "second_tag": ""
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "uppercase"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "dropdown"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_jxdz4E",
+        "price",
+        "acdfbebd-2671-4eec-8eb0-efc29484d54a",
+        "fa23c5b4-2eed-4884-9e8e-3a54827e4078",
+        "caption",
+        "rating",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "a26b587b-dece-4147-9e3f-87a8e6e6a410": {
+      "type": "newsletter",
+      "blocks": {
+        "template--19132287451443__a26b587b-dece-4147-9e3f-87a8e6e6a410-1686770137c5293171-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Notify me when back in stock!",
+            "heading_size": "h1"
+          }
+        },
+        "template--19132287451443__a26b587b-dece-4147-9e3f-87a8e6e6a410-1686770137c5293171-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know... The date is very close! </p>"
+          }
+        },
+        "template--19132287451443__a26b587b-dece-4147-9e3f-87a8e6e6a410-1686770137c5293171-2": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--19132287451443__a26b587b-dece-4147-9e3f-87a8e6e6a410-1686770137c5293171-0",
+        "template--19132287451443__a26b587b-dece-4147-9e3f-87a8e6e6a410-1686770137c5293171-1",
+        "template--19132287451443__a26b587b-dece-4147-9e3f-87a8e6e6a410-1686770137c5293171-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"Incredible results My teeth look brighter after just a few uses. So easy to add to my routine I'm obsessed\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Gemma. S</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 8
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Features",
+            "icon": "lightning_bolt",
+            "row_content": "<p>✔ Remove and prevent all types of stains & yellow teeth.</p><p>✔ Effectively eliminate the damage on teeth from coffee, wine, and more for a pristine smile.</p><p>✔ Get teeth dentist-smooth & squeaky clean.</p><p>✔ Achieve a dentist-approved, ultra-smooth, and fresh-clean feeling for your teeth.</p><p>✔ Gentle on enamel and gums, with no abrasiveness.</p><p>✔ Recognised as the top Teeth Whitener of 2023!</p><p>✔ Safe & natural ingredients for peace of mind</p><p>✔ Enjoy a 6-month supply of whitening per container.</p><p>✔ Achieve a noticeably brighter smile in just a few uses</p>",
+            "page": ""
+          }
+        },
+        "dc156c5a-46c9-43e5-acbd-475340353fc0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "List of ingredients",
+            "icon": "leaf",
+            "row_content": "<p>Calcium Carbonate, Cyclodextrin, Sodium Bicarbonate, Xylitol, Phtalimidoperoxycaproic Acid (PAP), Sodium Cocoyl Isethionate, Tetrasodium Pyrophosphate, Hydroxyapatite (nano), Mica (Ci77019), PVP, Phenoxyethanol, Mint Flavour (Aroma), Potassium Citrate, Sucralose, Menthol, Water, Monosodium Citrate, Ethylhexyglycerin</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "box",
+            "row_content": "<p>Each order of PAP+ Teeth Whitening Powder consists of:</p><p>1x Premium Box Packaging</p><p>1x PAP+ Teeth Whitening Powder</p>",
+            "page": ""
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Instructions",
+            "icon": "question_mark",
+            "row_content": "<p>Wondering how you can get the most out of your PAP+ Teeth Whitening Powder?</p><p>There's two ways to using the Teeth Whitening Powder:</p><p>1) Start by applying your toothpaste, and then gently dip your toothbrush with the toothpaste into the PAP+ Powder.</p><p>2) Alternatively, you can use it as a prelude to your daily brushing routine. Simply dip your toothbrush into the powder, brush your teeth vigorously for 2 minutes, and then proceed with your regular brushing regimen.</p><p>Recommended usage time: 3x per week</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "Can the Teeth Whitening Powder be used on composite bonding, veneer or fillings?",
+            "icon": "question_mark",
+            "row_content": "<p>Yes, the Teeth Whitening Powder is suitable for use on composite bonding, veneers, and fillings. While it is gentle on all types of dental work, it effectively removes surface stains from your teeth. The formula is designed to enhance your smile by brightening your natural teeth without compromising the integrity of your dental restorations.<br/></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "dc156c5a-46c9-43e5-acbd-475340353fc0",
+        "collapsible-row-1",
+        "2eef6090-250f-48ad-a4ec-4aacca83c975",
+        "collapsible-row-0"
+      ],
+      "settings": {
+        "caption": "Teeth Whitening Powder  (2 Weeks Supply)",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "16631668754f796b02": {
+      "type": "index-custom-section-bars",
+      "blocks": {
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "Free Ireland <br>Delivery",
+            "sub-title": ""
+          }
+        },
+        "af983e68-10ac-4309-949d-5ca21cea51e7": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested <br>& Certified!",
+            "sub-title": ""
+          }
+        },
+        "526109f0-884e-4674-800b-e3b3f978d9a5": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan<br> Certified",
+            "sub-title": ""
+          }
+        },
+        "9518564d-3948-4496-b9b7-11e23a5ef137": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "30 Day Money Back  Guarantee",
+            "sub-title": ""
+          }
+        },
+        "fd363c03-b8d7-47ef-9260-25049ad70c98": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "250,000+ Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "42c5c8eb-46a3-40e2-9cd3-8751e1f84e70",
+        "af983e68-10ac-4309-949d-5ca21cea51e7",
+        "526109f0-884e-4674-800b-e3b3f978d9a5",
+        "9518564d-3948-4496-b9b7-11e23a5ef137",
+        "fd363c03-b8d7-47ef-9260-25049ad70c98"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3_3.png"
+      }
+    },
+    "166487234450a733f6": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_6BYkaR": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_6BYkaR"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "a26b587b-dece-4147-9e3f-87a8e6e6a410",
+    "rich-text-0",
+    "collapsible-content",
+    "16631668754f796b02",
+    "166487234450a733f6",
+    "product-recommendations"
+  ]
+}

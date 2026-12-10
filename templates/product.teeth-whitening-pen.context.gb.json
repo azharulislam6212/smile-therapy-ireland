@@ -1,0 +1,36 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.teeth-whitening-pen.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "e3334334-9f21-4ce9-9378-b6538fe22d5f": {
+          "settings": {
+            "first_tag": "SPECIAL DEAL: BUY 2 FOR £22.99! JUST ADD 2 TO CART!"
+          }
+        }
+      }
+    },
+    "collapsible-content": {
+      "settings": {},
+      "blocks": {
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "disabled": false,
+          "settings": {}
+        }
+      }
+    }
+  }
+}
