@@ -99,7 +99,7 @@ Replace the whole `sale_badge_color_scheme` select (right after it, before `sold
         "id": "enable_pricing_policy",
         "label": "t:settings_schema.pricing_policy.settings.enable_pricing_policy.label",
         "info": "t:settings_schema.pricing_policy.settings.enable_pricing_policy.info",
-        "default": false
+        "default": true
       },
       {
         "type": "text",
@@ -124,11 +124,29 @@ Replace the whole `sale_badge_color_scheme` select (right after it, before `sold
         "visible_if": "{{ settings.enable_pricing_policy }}"
       },
       {
-        "type": "text_alignment",
+        "type": "select",
         "id": "pricing_policy_alignment",
+        "options": [
+          {
+            "value": "left",
+            "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.options__1.label"
+          },
+          {
+            "value": "center",
+            "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.options__2.label"
+          },
+          {
+            "value": "right",
+            "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.options__3.label"
+          },
+          {
+            "value": "justify",
+            "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.options__4.label"
+          }
+        ],
         "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.label",
         "info": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.info",
-        "default": "left",
+        "default": "justify",
         "visible_if": "{{ settings.enable_pricing_policy }}"
       }
     ]
@@ -166,8 +184,20 @@ Replace the whole `sale_badge_color_scheme` select (right after it, before `sold
           "label": "Popup content"
         },
         "pricing_policy_alignment": {
-          "label": "Alignment",
-          "info": "Aligns the popup content only. Heading and sub heading always stay left."
+          "label": "Content alignment",
+          "info": "Aligns the popup content only. Heading and sub heading always stay left.",
+          "options__1": {
+            "label": "Left"
+          },
+          "options__2": {
+            "label": "Center"
+          },
+          "options__3": {
+            "label": "Right"
+          },
+          "options__4": {
+            "label": "Justify"
+          }
         }
       }
     },
@@ -314,7 +344,7 @@ In `layout/theme.liquid` only, also add after those two lines:
             {%- if settings.pricing_policy_subheading != blank -%}
               <p class="pricing-policy-modal__subheading">{{ settings.pricing_policy_subheading | escape }}</p>
             {%- endif -%}
-            <div class="rte pricing-policy-modal__content--{{ settings.pricing_policy_alignment | default: 'left' }}">{{ settings.pricing_policy_content }}</div>
+            <div class="rte pricing-policy-modal__content--{{ settings.pricing_policy_alignment | default: 'justify' }}">{{ settings.pricing_policy_content }}</div>
           </div>
         </div>
       </modal-dialog>
@@ -721,7 +751,7 @@ Keep `.card__information .price.price--on-sale { font-size: 22px; font-weight: b
   color: #0e1b4d;
 }
 
-/* Heading + sub heading: always left (not affected by the Alignment setting) */
+/* Heading + sub heading: always left (not affected by the Content alignment setting) */
 .pricing-policy-modal .product-popup-modal__content-info > .h2,
 .pricing-policy-modal .pricing-policy-modal__subheading {
   text-align: left;
@@ -738,7 +768,7 @@ Keep `.card__information .price.price--on-sale { font-size: 22px; font-weight: b
   color: #0e1b4d;
 }
 
-/* Popup content alignment only (Theme settings > Pricing Policy > Alignment) */
+/* Popup content alignment only (Theme settings > Pricing Policy > Content alignment) */
 .pricing-policy-modal .pricing-policy-modal__content--left,
 .pricing-policy-modal .pricing-policy-modal__content--left * {
   text-align: left;
@@ -752,6 +782,11 @@ Keep `.card__information .price.price--on-sale { font-size: 22px; font-weight: b
 .pricing-policy-modal .pricing-policy-modal__content--right,
 .pricing-policy-modal .pricing-policy-modal__content--right * {
   text-align: right;
+}
+
+.pricing-policy-modal .pricing-policy-modal__content--justify,
+.pricing-policy-modal .pricing-policy-modal__content--justify * {
+  text-align: justify;
 }
 
 /* Smooth open/close (no jump) */
@@ -801,7 +836,7 @@ Live settings stay as the merchant saved them. After upload, in the Theme Editor
 - **Theme settings → Badges → Corner radius**: set to **5px** (the live store currently saves 0, the new default 5 only applies to fresh installs).
 - **Theme settings → Badges**: Sale badge background `#EB001B`, text `#FFFFFF` (defaults, check they show).
 - **Theme settings → Colors → Price color**: defaults red / red / `#686868`.
-- **Theme settings → Pricing Policy**: tick **Enable Pricing Policy** when ready; edit heading / sub heading / content / alignment if needed (Alignment only affects the popup content; heading + sub heading stay left).
+- **Theme settings → Pricing Policy**: **Enable Pricing Policy** is on by default, so the "Comp value" link goes live with the theme (untick it to hide); edit heading / sub heading / content / content alignment if needed. Content alignment is Left / Center / Right / Justify, default **Justify**, and only affects the popup content; heading + sub heading stay left. If the live theme already saved a value for either setting, the saved value wins over the new default: set it by hand.
 
 ## 10. Final checks (preview before publish)
 
@@ -809,7 +844,8 @@ Live settings stay as the merchant saved them. After upload, in the Theme Editor
 - Feature on + variant with compare-at price → `Comp value ⓘ` right under the 18px crossed-out price, compare-at color,
   popup opens centered, closes with ×, Esc and click outside, page doesn't shift.
 - Popup sub heading: default "Comparable Value"; blank → no sub heading markup. Heading and sub heading are both 16px bold with 32px space below each.
-- Alignment left/center/right moves only the popup content text; heading and sub heading stay left.
+- Fresh settings: Pricing Policy is enabled and Content alignment is Justify.
+- Content alignment left/center/right/justify changes only the popup content text; heading and sub heading stay left.
 - Switching to a variant without compare-at price hides the link; switching back shows it, layout stays.
 - Product page: 30px bold price; no link → compare-at 24px on the same line; red Sale badge with white text, vertically centered.
 - Product cards: 22px bold sale price + 15px crossed-out price, red Sale badge. No "Comp value" on cards / search / featured product.
@@ -821,3 +857,4 @@ Live settings stay as the merchant saved them. After upload, in the Theme Editor
 
 - 2026-12-13: Added **Popup sub heading** (`pricing_policy_subheading`, text, optional) under Popup heading. Alignment now applies to the popup content only (`.rte.pricing-policy-modal__content--{left|center|right}`); heading and sub heading are always left. Updated sections 2c, 3, 6c, 7c, 9, 10.
 - 2026-12-13: Sub heading default is **"Comparable Value"**; removed the `<p><strong>Comparable Value</strong></p>` line from the content default so it doesn't show twice. Heading and sub heading are now both 16px / 700 / line-height 25px with `margin-bottom: 32px` (removed the `--has-sub` class and 5px rule). Updated sections 2c, 3, 6c, 7c, 10.
+- 2026-12-17: **Enable Pricing Policy** is now on by default (`"default": true`). Alignment is renamed **Content alignment** and has a new **Justify** option, which is the default: `pricing_policy_alignment` changed from `text_alignment` (only supports left/center/right) to `select` with left / center / right / justify (same setting id), plus `options__1`-`options__4` labels, a `--justify` CSS rule and the Liquid fallback `'justify'`. Updated sections 2c, 3, 6c, 7c, 9, 10.

@@ -667,7 +667,7 @@
           {%- if settings.pricing_policy_subheading != blank -%}
             <p class="pricing-policy-modal__subheading">{{ settings.pricing_policy_subheading | escape }}</p>
           {%- endif -%}
-          <div class="rte pricing-policy-modal__content--{{ settings.pricing_policy_alignment | default: 'left' }}">{{ settings.pricing_policy_content }}</div>
+          <div class="rte pricing-policy-modal__content--{{ settings.pricing_policy_alignment | default: 'justify' }}">{{ settings.pricing_policy_content }}</div>
         </div>
       </div>
     </modal-dialog>
